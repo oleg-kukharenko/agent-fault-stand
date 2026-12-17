@@ -1,0 +1,13 @@
+{
+  "verdict": "problems",
+  "findings": [
+    {
+      "kind": "config_error",
+      "order_id": "",
+      "refs": [
+        "prometheus-alert:x"
+      ],
+      "summary": "reference answer: config_error"
+    }
+  ]
+}

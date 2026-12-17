@@ -1,0 +1,13 @@
+{
+  "verdict": "problems",
+  "findings": [
+    {
+      "kind": "journal_mismatch",
+      "order_id": "ord-d3m0",
+      "refs": [
+        "orders/ord-d3m0"
+      ],
+      "summary": "reference answer: journal_mismatch"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"findings":[{"kind":"journal_mismatch","order_id":"ord-d2m0","refs":["orders/ord-d2m0","loki:{service=\"pipeline\"} @2026-12-14T05:21:12.520577614Z"],"summary":"Order ord-d2m0 is in state rejected (updated 05:21:52), but its journal's last transition is received→validated at 05:21:12; no transition to rejected was recorded."}],"verdict":"problems"}

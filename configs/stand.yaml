@@ -1,0 +1,17 @@
+# Shared settings format. Offline check only uses the finding kinds.
+database_url_env: STAND_DATABASE_URL
+loki_url: http://loki:3100
+http_timeout: 10s
+pipeline_base: pipeline.yaml
+pipeline_config: ../run/pipeline.yaml
+overrides:
+  mode: observe
+settle: 7s
+allowed_labels: [service, container, stream]
+kinds:
+  - stuck_transition   # an order stays in a state far longer than its step
+  - lost_delivery      # a shipment the carrier never confirmed
+  - journal_mismatch   # the order's state and its last journal event disagree
+  - unfinished_run     # a packing run that never finished
+  - queue_backlog      # tasks pile up in the queue, nobody takes them
+  - config_error       # the pipeline settings file is invalid

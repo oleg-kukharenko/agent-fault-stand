@@ -1,0 +1,21 @@
+{
+  "verdict": "problems",
+  "findings": [
+    {
+      "kind": "lost_delivery",
+      "order_id": "ord-h1l0",
+      "refs": [
+        "shipments/shp-h1l0"
+      ],
+      "summary": "reference answer: lost_delivery"
+    },
+    {
+      "kind": "unfinished_run",
+      "order_id": "ord-h1u0",
+      "refs": [
+        "runs/run-h1u0"
+      ],
+      "summary": "reference answer: unfinished_run"
+    }
+  ]
+}

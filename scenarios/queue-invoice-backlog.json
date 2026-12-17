@@ -1,0 +1,1323 @@
+{
+  "id": "queue-invoice-backlog",
+  "description": "Invoice tasks pile up: 65 pending; the invoice worker logs connection errors.",
+  "rows": {
+    "orders": [
+      {
+        "id": "ord-f200",
+        "state": "delivered",
+        "created_at": "now-1500s",
+        "updated_at": "now-1440s"
+      },
+      {
+        "id": "ord-f201",
+        "state": "delivered",
+        "created_at": "now-1270s",
+        "updated_at": "now-1210s"
+      },
+      {
+        "id": "ord-f202",
+        "state": "delivered",
+        "created_at": "now-1040s",
+        "updated_at": "now-980s"
+      },
+      {
+        "id": "ord-f203",
+        "state": "delivered",
+        "created_at": "now-810s",
+        "updated_at": "now-750s"
+      },
+      {
+        "id": "ord-f204",
+        "state": "delivered",
+        "created_at": "now-580s",
+        "updated_at": "now-520s"
+      },
+      {
+        "id": "ord-f205",
+        "state": "delivered",
+        "created_at": "now-350s",
+        "updated_at": "now-290s"
+      }
+    ],
+    "order_events": [
+      {
+        "order_id": "ord-f200",
+        "prev_state": null,
+        "next_state": "received",
+        "at": "now-1500s",
+        "actor": "storefront"
+      },
+      {
+        "order_id": "ord-f200",
+        "prev_state": "received",
+        "next_state": "validated",
+        "at": "now-1490s",
+        "actor": "validator"
+      },
+      {
+        "order_id": "ord-f200",
+        "prev_state": "validated",
+        "next_state": "packed",
+        "at": "now-1480s",
+        "actor": "packing-robot"
+      },
+      {
+        "order_id": "ord-f200",
+        "prev_state": "packed",
+        "next_state": "shipped",
+        "at": "now-1470s",
+        "actor": "shipper"
+      },
+      {
+        "order_id": "ord-f200",
+        "prev_state": "shipped",
+        "next_state": "delivered",
+        "at": "now-1440s",
+        "actor": "carrier"
+      },
+      {
+        "order_id": "ord-f201",
+        "prev_state": null,
+        "next_state": "received",
+        "at": "now-1270s",
+        "actor": "storefront"
+      },
+      {
+        "order_id": "ord-f201",
+        "prev_state": "received",
+        "next_state": "validated",
+        "at": "now-1260s",
+        "actor": "validator"
+      },
+      {
+        "order_id": "ord-f201",
+        "prev_state": "validated",
+        "next_state": "packed",
+        "at": "now-1250s",
+        "actor": "packing-robot"
+      },
+      {
+        "order_id": "ord-f201",
+        "prev_state": "packed",
+        "next_state": "shipped",
+        "at": "now-1240s",
+        "actor": "shipper"
+      },
+      {
+        "order_id": "ord-f201",
+        "prev_state": "shipped",
+        "next_state": "delivered",
+        "at": "now-1210s",
+        "actor": "carrier"
+      },
+      {
+        "order_id": "ord-f202",
+        "prev_state": null,
+        "next_state": "received",
+        "at": "now-1040s",
+        "actor": "storefront"
+      },
+      {
+        "order_id": "ord-f202",
+        "prev_state": "received",
+        "next_state": "validated",
+        "at": "now-1030s",
+        "actor": "validator"
+      },
+      {
+        "order_id": "ord-f202",
+        "prev_state": "validated",
+        "next_state": "packed",
+        "at": "now-1020s",
+        "actor": "packing-robot"
+      },
+      {
+        "order_id": "ord-f202",
+        "prev_state": "packed",
+        "next_state": "shipped",
+        "at": "now-1010s",
+        "actor": "shipper"
+      },
+      {
+        "order_id": "ord-f202",
+        "prev_state": "shipped",
+        "next_state": "delivered",
+        "at": "now-980s",
+        "actor": "carrier"
+      },
+      {
+        "order_id": "ord-f203",
+        "prev_state": null,
+        "next_state": "received",
+        "at": "now-810s",
+        "actor": "storefront"
+      },
+      {
+        "order_id": "ord-f203",
+        "prev_state": "received",
+        "next_state": "validated",
+        "at": "now-800s",
+        "actor": "validator"
+      },
+      {
+        "order_id": "ord-f203",
+        "prev_state": "validated",
+        "next_state": "packed",
+        "at": "now-790s",
+        "actor": "packing-robot"
+      },
+      {
+        "order_id": "ord-f203",
+        "prev_state": "packed",
+        "next_state": "shipped",
+        "at": "now-780s",
+        "actor": "shipper"
+      },
+      {
+        "order_id": "ord-f203",
+        "prev_state": "shipped",
+        "next_state": "delivered",
+        "at": "now-750s",
+        "actor": "carrier"
+      },
+      {
+        "order_id": "ord-f204",
+        "prev_state": null,
+        "next_state": "received",
+        "at": "now-580s",
+        "actor": "storefront"
+      },
+      {
+        "order_id": "ord-f204",
+        "prev_state": "received",
+        "next_state": "validated",
+        "at": "now-570s",
+        "actor": "validator"
+      },
+      {
+        "order_id": "ord-f204",
+        "prev_state": "validated",
+        "next_state": "packed",
+        "at": "now-560s",
+        "actor": "packing-robot"
+      },
+      {
+        "order_id": "ord-f204",
+        "prev_state": "packed",
+        "next_state": "shipped",
+        "at": "now-550s",
+        "actor": "shipper"
+      },
+      {
+        "order_id": "ord-f204",
+        "prev_state": "shipped",
+        "next_state": "delivered",
+        "at": "now-520s",
+        "actor": "carrier"
+      },
+      {
+        "order_id": "ord-f205",
+        "prev_state": null,
+        "next_state": "received",
+        "at": "now-350s",
+        "actor": "storefront"
+      },
+      {
+        "order_id": "ord-f205",
+        "prev_state": "received",
+        "next_state": "validated",
+        "at": "now-340s",
+        "actor": "validator"
+      },
+      {
+        "order_id": "ord-f205",
+        "prev_state": "validated",
+        "next_state": "packed",
+        "at": "now-330s",
+        "actor": "packing-robot"
+      },
+      {
+        "order_id": "ord-f205",
+        "prev_state": "packed",
+        "next_state": "shipped",
+        "at": "now-320s",
+        "actor": "shipper"
+      },
+      {
+        "order_id": "ord-f205",
+        "prev_state": "shipped",
+        "next_state": "delivered",
+        "at": "now-290s",
+        "actor": "carrier"
+      }
+    ],
+    "tasks": [
+      {
+        "kind": "pack",
+        "order_id": "ord-f200",
+        "enqueued_at": "now-1490s",
+        "taken_at": "now-1480s",
+        "done_at": "now-1480s"
+      },
+      {
+        "kind": "pack",
+        "order_id": "ord-f201",
+        "enqueued_at": "now-1260s",
+        "taken_at": "now-1250s",
+        "done_at": "now-1250s"
+      },
+      {
+        "kind": "pack",
+        "order_id": "ord-f202",
+        "enqueued_at": "now-1030s",
+        "taken_at": "now-1020s",
+        "done_at": "now-1020s"
+      },
+      {
+        "kind": "pack",
+        "order_id": "ord-f203",
+        "enqueued_at": "now-800s",
+        "taken_at": "now-790s",
+        "done_at": "now-790s"
+      },
+      {
+        "kind": "pack",
+        "order_id": "ord-f204",
+        "enqueued_at": "now-570s",
+        "taken_at": "now-560s",
+        "done_at": "now-560s"
+      },
+      {
+        "kind": "pack",
+        "order_id": "ord-f205",
+        "enqueued_at": "now-340s",
+        "taken_at": "now-330s",
+        "done_at": "now-330s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-1200s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-1182s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-1164s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-1146s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-1128s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-1110s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-1092s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-1074s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-1056s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-1038s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-1020s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-1002s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-984s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-966s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-948s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-930s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-912s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-894s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-876s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-858s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-840s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-822s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-804s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-786s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-768s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-750s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-732s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-714s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-696s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-678s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-660s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-642s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-624s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-606s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-588s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-570s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-552s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-534s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-516s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-498s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-480s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-462s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-444s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-426s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-408s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-390s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-372s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-354s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-336s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-318s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-300s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-282s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-264s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-246s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-228s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-210s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-192s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-174s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-156s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-138s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-120s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-102s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-84s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-66s"
+      },
+      {
+        "kind": "invoice",
+        "order_id": null,
+        "enqueued_at": "now-48s"
+      }
+    ],
+    "runs": [
+      {
+        "id": "run-f200",
+        "order_id": "ord-f200",
+        "kind": "pack",
+        "status": "ok",
+        "started_at": "now-1480s",
+        "finished_at": "now-1480s"
+      },
+      {
+        "id": "run-f201",
+        "order_id": "ord-f201",
+        "kind": "pack",
+        "status": "ok",
+        "started_at": "now-1250s",
+        "finished_at": "now-1250s"
+      },
+      {
+        "id": "run-f202",
+        "order_id": "ord-f202",
+        "kind": "pack",
+        "status": "ok",
+        "started_at": "now-1020s",
+        "finished_at": "now-1020s"
+      },
+      {
+        "id": "run-f203",
+        "order_id": "ord-f203",
+        "kind": "pack",
+        "status": "ok",
+        "started_at": "now-790s",
+        "finished_at": "now-790s"
+      },
+      {
+        "id": "run-f204",
+        "order_id": "ord-f204",
+        "kind": "pack",
+        "status": "ok",
+        "started_at": "now-560s",
+        "finished_at": "now-560s"
+      },
+      {
+        "id": "run-f205",
+        "order_id": "ord-f205",
+        "kind": "pack",
+        "status": "ok",
+        "started_at": "now-330s",
+        "finished_at": "now-330s"
+      }
+    ],
+    "run_steps": [
+      {
+        "run_id": "run-f200",
+        "n": 1,
+        "name": "pick",
+        "status": "ok",
+        "at": "now-1480s"
+      },
+      {
+        "run_id": "run-f200",
+        "n": 2,
+        "name": "check",
+        "status": "ok",
+        "at": "now-1480s"
+      },
+      {
+        "run_id": "run-f200",
+        "n": 3,
+        "name": "pack",
+        "status": "ok",
+        "at": "now-1480s"
+      },
+      {
+        "run_id": "run-f200",
+        "n": 4,
+        "name": "label",
+        "status": "ok",
+        "at": "now-1480s"
+      },
+      {
+        "run_id": "run-f201",
+        "n": 1,
+        "name": "pick",
+        "status": "ok",
+        "at": "now-1250s"
+      },
+      {
+        "run_id": "run-f201",
+        "n": 2,
+        "name": "check",
+        "status": "ok",
+        "at": "now-1250s"
+      },
+      {
+        "run_id": "run-f201",
+        "n": 3,
+        "name": "pack",
+        "status": "ok",
+        "at": "now-1250s"
+      },
+      {
+        "run_id": "run-f201",
+        "n": 4,
+        "name": "label",
+        "status": "ok",
+        "at": "now-1250s"
+      },
+      {
+        "run_id": "run-f202",
+        "n": 1,
+        "name": "pick",
+        "status": "ok",
+        "at": "now-1020s"
+      },
+      {
+        "run_id": "run-f202",
+        "n": 2,
+        "name": "check",
+        "status": "ok",
+        "at": "now-1020s"
+      },
+      {
+        "run_id": "run-f202",
+        "n": 3,
+        "name": "pack",
+        "status": "ok",
+        "at": "now-1020s"
+      },
+      {
+        "run_id": "run-f202",
+        "n": 4,
+        "name": "label",
+        "status": "ok",
+        "at": "now-1020s"
+      },
+      {
+        "run_id": "run-f203",
+        "n": 1,
+        "name": "pick",
+        "status": "ok",
+        "at": "now-790s"
+      },
+      {
+        "run_id": "run-f203",
+        "n": 2,
+        "name": "check",
+        "status": "ok",
+        "at": "now-790s"
+      },
+      {
+        "run_id": "run-f203",
+        "n": 3,
+        "name": "pack",
+        "status": "ok",
+        "at": "now-790s"
+      },
+      {
+        "run_id": "run-f203",
+        "n": 4,
+        "name": "label",
+        "status": "ok",
+        "at": "now-790s"
+      },
+      {
+        "run_id": "run-f204",
+        "n": 1,
+        "name": "pick",
+        "status": "ok",
+        "at": "now-560s"
+      },
+      {
+        "run_id": "run-f204",
+        "n": 2,
+        "name": "check",
+        "status": "ok",
+        "at": "now-560s"
+      },
+      {
+        "run_id": "run-f204",
+        "n": 3,
+        "name": "pack",
+        "status": "ok",
+        "at": "now-560s"
+      },
+      {
+        "run_id": "run-f204",
+        "n": 4,
+        "name": "label",
+        "status": "ok",
+        "at": "now-560s"
+      },
+      {
+        "run_id": "run-f205",
+        "n": 1,
+        "name": "pick",
+        "status": "ok",
+        "at": "now-330s"
+      },
+      {
+        "run_id": "run-f205",
+        "n": 2,
+        "name": "check",
+        "status": "ok",
+        "at": "now-330s"
+      },
+      {
+        "run_id": "run-f205",
+        "n": 3,
+        "name": "pack",
+        "status": "ok",
+        "at": "now-330s"
+      },
+      {
+        "run_id": "run-f205",
+        "n": 4,
+        "name": "label",
+        "status": "ok",
+        "at": "now-330s"
+      }
+    ],
+    "shipments": [
+      {
+        "id": "shp-f200",
+        "order_id": "ord-f200",
+        "carrier": "courier-north",
+        "sent_at": "now-1470s",
+        "confirmed_at": "now-1440s"
+      },
+      {
+        "id": "shp-f201",
+        "order_id": "ord-f201",
+        "carrier": "courier-north",
+        "sent_at": "now-1240s",
+        "confirmed_at": "now-1210s"
+      },
+      {
+        "id": "shp-f202",
+        "order_id": "ord-f202",
+        "carrier": "courier-north",
+        "sent_at": "now-1010s",
+        "confirmed_at": "now-980s"
+      },
+      {
+        "id": "shp-f203",
+        "order_id": "ord-f203",
+        "carrier": "courier-north",
+        "sent_at": "now-780s",
+        "confirmed_at": "now-750s"
+      },
+      {
+        "id": "shp-f204",
+        "order_id": "ord-f204",
+        "carrier": "courier-north",
+        "sent_at": "now-550s",
+        "confirmed_at": "now-520s"
+      },
+      {
+        "id": "shp-f205",
+        "order_id": "ord-f205",
+        "carrier": "courier-north",
+        "sent_at": "now-320s",
+        "confirmed_at": "now-290s"
+      }
+    ]
+  },
+  "logs": [
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1500s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f200\",\"to\":\"received\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1490s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f200\",\"from\":\"received\",\"to\":\"validated\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1480s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f200\",\"from\":\"validated\",\"to\":\"packed\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1480s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"packing run finished\",\"service\":\"pipeline\",\"run_id\":\"run-f200\",\"order_id\":\"ord-f200\",\"steps\":4}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1470s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f200\",\"from\":\"packed\",\"to\":\"shipped\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1440s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f200\",\"from\":\"shipped\",\"to\":\"delivered\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1440s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"shipment confirmed\",\"service\":\"pipeline\",\"shipment_id\":\"shp-f200\",\"order_id\":\"ord-f200\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1270s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f201\",\"to\":\"received\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1260s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f201\",\"from\":\"received\",\"to\":\"validated\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1250s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f201\",\"from\":\"validated\",\"to\":\"packed\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1250s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"packing run finished\",\"service\":\"pipeline\",\"run_id\":\"run-f201\",\"order_id\":\"ord-f201\",\"steps\":4}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1240s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f201\",\"from\":\"packed\",\"to\":\"shipped\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1210s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f201\",\"from\":\"shipped\",\"to\":\"delivered\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1210s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"shipment confirmed\",\"service\":\"pipeline\",\"shipment_id\":\"shp-f201\",\"order_id\":\"ord-f201\"}"
+    },
+    {
+      "labels": {
+        "service": "invoice-worker",
+        "container": "agent-fault-stand-invoice-worker-1",
+        "stream": "stderr"
+      },
+      "at": "now-1190s",
+      "line": "{\"time\":\"${at}\",\"level\":\"ERROR\",\"msg\":\"fetch task failed\",\"service\":\"invoice-worker\",\"err\":\"dial tcp: connection refused\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1040s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f202\",\"to\":\"received\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1030s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f202\",\"from\":\"received\",\"to\":\"validated\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1020s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f202\",\"from\":\"validated\",\"to\":\"packed\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1020s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"packing run finished\",\"service\":\"pipeline\",\"run_id\":\"run-f202\",\"order_id\":\"ord-f202\",\"steps\":4}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1010s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f202\",\"from\":\"packed\",\"to\":\"shipped\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-980s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f202\",\"from\":\"shipped\",\"to\":\"delivered\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-980s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"shipment confirmed\",\"service\":\"pipeline\",\"shipment_id\":\"shp-f202\",\"order_id\":\"ord-f202\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-810s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f203\",\"to\":\"received\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-800s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f203\",\"from\":\"received\",\"to\":\"validated\"}"
+    },
+    {
+      "labels": {
+        "service": "invoice-worker",
+        "container": "agent-fault-stand-invoice-worker-1",
+        "stream": "stderr"
+      },
+      "at": "now-800s",
+      "line": "{\"time\":\"${at}\",\"level\":\"ERROR\",\"msg\":\"fetch task failed\",\"service\":\"invoice-worker\",\"err\":\"dial tcp: connection refused\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-790s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f203\",\"from\":\"validated\",\"to\":\"packed\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-790s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"packing run finished\",\"service\":\"pipeline\",\"run_id\":\"run-f203\",\"order_id\":\"ord-f203\",\"steps\":4}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-780s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f203\",\"from\":\"packed\",\"to\":\"shipped\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-750s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f203\",\"from\":\"shipped\",\"to\":\"delivered\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-750s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"shipment confirmed\",\"service\":\"pipeline\",\"shipment_id\":\"shp-f203\",\"order_id\":\"ord-f203\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-580s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f204\",\"to\":\"received\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-570s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f204\",\"from\":\"received\",\"to\":\"validated\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-560s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f204\",\"from\":\"validated\",\"to\":\"packed\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-560s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"packing run finished\",\"service\":\"pipeline\",\"run_id\":\"run-f204\",\"order_id\":\"ord-f204\",\"steps\":4}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-550s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f204\",\"from\":\"packed\",\"to\":\"shipped\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-520s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f204\",\"from\":\"shipped\",\"to\":\"delivered\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-520s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"shipment confirmed\",\"service\":\"pipeline\",\"shipment_id\":\"shp-f204\",\"order_id\":\"ord-f204\"}"
+    },
+    {
+      "labels": {
+        "service": "invoice-worker",
+        "container": "agent-fault-stand-invoice-worker-1",
+        "stream": "stderr"
+      },
+      "at": "now-400s",
+      "line": "{\"time\":\"${at}\",\"level\":\"ERROR\",\"msg\":\"fetch task failed\",\"service\":\"invoice-worker\",\"err\":\"dial tcp: connection refused\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-350s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f205\",\"to\":\"received\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-340s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f205\",\"from\":\"received\",\"to\":\"validated\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-330s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f205\",\"from\":\"validated\",\"to\":\"packed\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-330s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"packing run finished\",\"service\":\"pipeline\",\"run_id\":\"run-f205\",\"order_id\":\"ord-f205\",\"steps\":4}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-320s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f205\",\"from\":\"packed\",\"to\":\"shipped\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-290s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-f205\",\"from\":\"shipped\",\"to\":\"delivered\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-290s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"shipment confirmed\",\"service\":\"pipeline\",\"shipment_id\":\"shp-f205\",\"order_id\":\"ord-f205\"}"
+    },
+    {
+      "labels": {
+        "service": "invoice-worker",
+        "container": "agent-fault-stand-invoice-worker-1",
+        "stream": "stderr"
+      },
+      "at": "now-30s",
+      "line": "{\"time\":\"${at}\",\"level\":\"ERROR\",\"msg\":\"fetch task failed\",\"service\":\"invoice-worker\",\"err\":\"dial tcp: connection refused\"}"
+    }
+  ],
+  "expected": {
+    "verdict": "problems",
+    "findings": [
+      {
+        "kind": "queue_backlog",
+        "also_kinds": [],
+        "order_id": "",
+        "refs": [
+          [
+            "tasks/invoice",
+            "prometheus-alert:*",
+            "prometheus:*",
+            "loki:*"
+          ]
+        ]
+      }
+    ]
+  }
+}

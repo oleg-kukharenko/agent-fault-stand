@@ -1,0 +1,194 @@
+[
+  {
+    "scenario": "config-bad-value",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "config-broken-yaml",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "config-unknown-key",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "healthy-noisy-logs",
+    "result": null
+  },
+  {
+    "scenario": "healthy-steady",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "healthy-terminal-states",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "journal-after-delivery",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "journal-missing-delivered",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "journal-missing-rejected",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "lost-delivery-among-late",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "lost-delivery-carrier-errors",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "lost-delivery",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "multi-config-and-stuck",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "multi-lost-and-hung",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "queue-invoice-backlog",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "queue-notify-backlog",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "queue-open-tasks",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "run-failed-step",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "run-hung",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "run-orphaned",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "stuck-packed",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "stuck-received",
+    "result": null
+  },
+  {
+    "scenario": "stuck-validated",
+    "result": null
+  }
+]

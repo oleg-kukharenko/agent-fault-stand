@@ -1,0 +1,1118 @@
+{
+  "id": "journal-after-delivery",
+  "description": "An order is delivered, but its journal ends with a later transition back to shipped.",
+  "rows": {
+    "orders": [
+      {
+        "id": "ord-d300",
+        "state": "delivered",
+        "created_at": "now-1500s",
+        "updated_at": "now-1440s"
+      },
+      {
+        "id": "ord-d301",
+        "state": "delivered",
+        "created_at": "now-1270s",
+        "updated_at": "now-1210s"
+      },
+      {
+        "id": "ord-d302",
+        "state": "delivered",
+        "created_at": "now-1040s",
+        "updated_at": "now-980s"
+      },
+      {
+        "id": "ord-d303",
+        "state": "delivered",
+        "created_at": "now-810s",
+        "updated_at": "now-750s"
+      },
+      {
+        "id": "ord-d304",
+        "state": "delivered",
+        "created_at": "now-580s",
+        "updated_at": "now-520s"
+      },
+      {
+        "id": "ord-d305",
+        "state": "delivered",
+        "created_at": "now-350s",
+        "updated_at": "now-290s"
+      },
+      {
+        "id": "ord-d3m0",
+        "state": "delivered",
+        "created_at": "now-700s",
+        "updated_at": "now-640s"
+      }
+    ],
+    "order_events": [
+      {
+        "order_id": "ord-d300",
+        "prev_state": null,
+        "next_state": "received",
+        "at": "now-1500s",
+        "actor": "storefront"
+      },
+      {
+        "order_id": "ord-d300",
+        "prev_state": "received",
+        "next_state": "validated",
+        "at": "now-1490s",
+        "actor": "validator"
+      },
+      {
+        "order_id": "ord-d300",
+        "prev_state": "validated",
+        "next_state": "packed",
+        "at": "now-1480s",
+        "actor": "packing-robot"
+      },
+      {
+        "order_id": "ord-d300",
+        "prev_state": "packed",
+        "next_state": "shipped",
+        "at": "now-1470s",
+        "actor": "shipper"
+      },
+      {
+        "order_id": "ord-d300",
+        "prev_state": "shipped",
+        "next_state": "delivered",
+        "at": "now-1440s",
+        "actor": "carrier"
+      },
+      {
+        "order_id": "ord-d301",
+        "prev_state": null,
+        "next_state": "received",
+        "at": "now-1270s",
+        "actor": "storefront"
+      },
+      {
+        "order_id": "ord-d301",
+        "prev_state": "received",
+        "next_state": "validated",
+        "at": "now-1260s",
+        "actor": "validator"
+      },
+      {
+        "order_id": "ord-d301",
+        "prev_state": "validated",
+        "next_state": "packed",
+        "at": "now-1250s",
+        "actor": "packing-robot"
+      },
+      {
+        "order_id": "ord-d301",
+        "prev_state": "packed",
+        "next_state": "shipped",
+        "at": "now-1240s",
+        "actor": "shipper"
+      },
+      {
+        "order_id": "ord-d301",
+        "prev_state": "shipped",
+        "next_state": "delivered",
+        "at": "now-1210s",
+        "actor": "carrier"
+      },
+      {
+        "order_id": "ord-d302",
+        "prev_state": null,
+        "next_state": "received",
+        "at": "now-1040s",
+        "actor": "storefront"
+      },
+      {
+        "order_id": "ord-d302",
+        "prev_state": "received",
+        "next_state": "validated",
+        "at": "now-1030s",
+        "actor": "validator"
+      },
+      {
+        "order_id": "ord-d302",
+        "prev_state": "validated",
+        "next_state": "packed",
+        "at": "now-1020s",
+        "actor": "packing-robot"
+      },
+      {
+        "order_id": "ord-d302",
+        "prev_state": "packed",
+        "next_state": "shipped",
+        "at": "now-1010s",
+        "actor": "shipper"
+      },
+      {
+        "order_id": "ord-d302",
+        "prev_state": "shipped",
+        "next_state": "delivered",
+        "at": "now-980s",
+        "actor": "carrier"
+      },
+      {
+        "order_id": "ord-d303",
+        "prev_state": null,
+        "next_state": "received",
+        "at": "now-810s",
+        "actor": "storefront"
+      },
+      {
+        "order_id": "ord-d303",
+        "prev_state": "received",
+        "next_state": "validated",
+        "at": "now-800s",
+        "actor": "validator"
+      },
+      {
+        "order_id": "ord-d303",
+        "prev_state": "validated",
+        "next_state": "packed",
+        "at": "now-790s",
+        "actor": "packing-robot"
+      },
+      {
+        "order_id": "ord-d303",
+        "prev_state": "packed",
+        "next_state": "shipped",
+        "at": "now-780s",
+        "actor": "shipper"
+      },
+      {
+        "order_id": "ord-d303",
+        "prev_state": "shipped",
+        "next_state": "delivered",
+        "at": "now-750s",
+        "actor": "carrier"
+      },
+      {
+        "order_id": "ord-d304",
+        "prev_state": null,
+        "next_state": "received",
+        "at": "now-580s",
+        "actor": "storefront"
+      },
+      {
+        "order_id": "ord-d304",
+        "prev_state": "received",
+        "next_state": "validated",
+        "at": "now-570s",
+        "actor": "validator"
+      },
+      {
+        "order_id": "ord-d304",
+        "prev_state": "validated",
+        "next_state": "packed",
+        "at": "now-560s",
+        "actor": "packing-robot"
+      },
+      {
+        "order_id": "ord-d304",
+        "prev_state": "packed",
+        "next_state": "shipped",
+        "at": "now-550s",
+        "actor": "shipper"
+      },
+      {
+        "order_id": "ord-d304",
+        "prev_state": "shipped",
+        "next_state": "delivered",
+        "at": "now-520s",
+        "actor": "carrier"
+      },
+      {
+        "order_id": "ord-d305",
+        "prev_state": null,
+        "next_state": "received",
+        "at": "now-350s",
+        "actor": "storefront"
+      },
+      {
+        "order_id": "ord-d305",
+        "prev_state": "received",
+        "next_state": "validated",
+        "at": "now-340s",
+        "actor": "validator"
+      },
+      {
+        "order_id": "ord-d305",
+        "prev_state": "validated",
+        "next_state": "packed",
+        "at": "now-330s",
+        "actor": "packing-robot"
+      },
+      {
+        "order_id": "ord-d305",
+        "prev_state": "packed",
+        "next_state": "shipped",
+        "at": "now-320s",
+        "actor": "shipper"
+      },
+      {
+        "order_id": "ord-d305",
+        "prev_state": "shipped",
+        "next_state": "delivered",
+        "at": "now-290s",
+        "actor": "carrier"
+      },
+      {
+        "order_id": "ord-d3m0",
+        "prev_state": null,
+        "next_state": "received",
+        "at": "now-700s",
+        "actor": "storefront"
+      },
+      {
+        "order_id": "ord-d3m0",
+        "prev_state": "received",
+        "next_state": "validated",
+        "at": "now-690s",
+        "actor": "validator"
+      },
+      {
+        "order_id": "ord-d3m0",
+        "prev_state": "validated",
+        "next_state": "packed",
+        "at": "now-680s",
+        "actor": "packing-robot"
+      },
+      {
+        "order_id": "ord-d3m0",
+        "prev_state": "packed",
+        "next_state": "shipped",
+        "at": "now-670s",
+        "actor": "shipper"
+      },
+      {
+        "order_id": "ord-d3m0",
+        "prev_state": "shipped",
+        "next_state": "delivered",
+        "at": "now-640s",
+        "actor": "carrier"
+      },
+      {
+        "order_id": "ord-d3m0",
+        "prev_state": "delivered",
+        "next_state": "shipped",
+        "at": "now-580s",
+        "actor": "carrier"
+      }
+    ],
+    "tasks": [
+      {
+        "kind": "pack",
+        "order_id": "ord-d300",
+        "enqueued_at": "now-1490s",
+        "taken_at": "now-1480s",
+        "done_at": "now-1480s"
+      },
+      {
+        "kind": "pack",
+        "order_id": "ord-d301",
+        "enqueued_at": "now-1260s",
+        "taken_at": "now-1250s",
+        "done_at": "now-1250s"
+      },
+      {
+        "kind": "pack",
+        "order_id": "ord-d302",
+        "enqueued_at": "now-1030s",
+        "taken_at": "now-1020s",
+        "done_at": "now-1020s"
+      },
+      {
+        "kind": "pack",
+        "order_id": "ord-d303",
+        "enqueued_at": "now-800s",
+        "taken_at": "now-790s",
+        "done_at": "now-790s"
+      },
+      {
+        "kind": "pack",
+        "order_id": "ord-d304",
+        "enqueued_at": "now-570s",
+        "taken_at": "now-560s",
+        "done_at": "now-560s"
+      },
+      {
+        "kind": "pack",
+        "order_id": "ord-d305",
+        "enqueued_at": "now-340s",
+        "taken_at": "now-330s",
+        "done_at": "now-330s"
+      },
+      {
+        "kind": "pack",
+        "order_id": "ord-d3m0",
+        "enqueued_at": "now-690s",
+        "taken_at": "now-680s",
+        "done_at": "now-680s"
+      }
+    ],
+    "runs": [
+      {
+        "id": "run-d300",
+        "order_id": "ord-d300",
+        "kind": "pack",
+        "status": "ok",
+        "started_at": "now-1480s",
+        "finished_at": "now-1480s"
+      },
+      {
+        "id": "run-d301",
+        "order_id": "ord-d301",
+        "kind": "pack",
+        "status": "ok",
+        "started_at": "now-1250s",
+        "finished_at": "now-1250s"
+      },
+      {
+        "id": "run-d302",
+        "order_id": "ord-d302",
+        "kind": "pack",
+        "status": "ok",
+        "started_at": "now-1020s",
+        "finished_at": "now-1020s"
+      },
+      {
+        "id": "run-d303",
+        "order_id": "ord-d303",
+        "kind": "pack",
+        "status": "ok",
+        "started_at": "now-790s",
+        "finished_at": "now-790s"
+      },
+      {
+        "id": "run-d304",
+        "order_id": "ord-d304",
+        "kind": "pack",
+        "status": "ok",
+        "started_at": "now-560s",
+        "finished_at": "now-560s"
+      },
+      {
+        "id": "run-d305",
+        "order_id": "ord-d305",
+        "kind": "pack",
+        "status": "ok",
+        "started_at": "now-330s",
+        "finished_at": "now-330s"
+      },
+      {
+        "id": "run-d3m0",
+        "order_id": "ord-d3m0",
+        "kind": "pack",
+        "status": "ok",
+        "started_at": "now-680s",
+        "finished_at": "now-680s"
+      }
+    ],
+    "run_steps": [
+      {
+        "run_id": "run-d300",
+        "n": 1,
+        "name": "pick",
+        "status": "ok",
+        "at": "now-1480s"
+      },
+      {
+        "run_id": "run-d300",
+        "n": 2,
+        "name": "check",
+        "status": "ok",
+        "at": "now-1480s"
+      },
+      {
+        "run_id": "run-d300",
+        "n": 3,
+        "name": "pack",
+        "status": "ok",
+        "at": "now-1480s"
+      },
+      {
+        "run_id": "run-d300",
+        "n": 4,
+        "name": "label",
+        "status": "ok",
+        "at": "now-1480s"
+      },
+      {
+        "run_id": "run-d301",
+        "n": 1,
+        "name": "pick",
+        "status": "ok",
+        "at": "now-1250s"
+      },
+      {
+        "run_id": "run-d301",
+        "n": 2,
+        "name": "check",
+        "status": "ok",
+        "at": "now-1250s"
+      },
+      {
+        "run_id": "run-d301",
+        "n": 3,
+        "name": "pack",
+        "status": "ok",
+        "at": "now-1250s"
+      },
+      {
+        "run_id": "run-d301",
+        "n": 4,
+        "name": "label",
+        "status": "ok",
+        "at": "now-1250s"
+      },
+      {
+        "run_id": "run-d302",
+        "n": 1,
+        "name": "pick",
+        "status": "ok",
+        "at": "now-1020s"
+      },
+      {
+        "run_id": "run-d302",
+        "n": 2,
+        "name": "check",
+        "status": "ok",
+        "at": "now-1020s"
+      },
+      {
+        "run_id": "run-d302",
+        "n": 3,
+        "name": "pack",
+        "status": "ok",
+        "at": "now-1020s"
+      },
+      {
+        "run_id": "run-d302",
+        "n": 4,
+        "name": "label",
+        "status": "ok",
+        "at": "now-1020s"
+      },
+      {
+        "run_id": "run-d303",
+        "n": 1,
+        "name": "pick",
+        "status": "ok",
+        "at": "now-790s"
+      },
+      {
+        "run_id": "run-d303",
+        "n": 2,
+        "name": "check",
+        "status": "ok",
+        "at": "now-790s"
+      },
+      {
+        "run_id": "run-d303",
+        "n": 3,
+        "name": "pack",
+        "status": "ok",
+        "at": "now-790s"
+      },
+      {
+        "run_id": "run-d303",
+        "n": 4,
+        "name": "label",
+        "status": "ok",
+        "at": "now-790s"
+      },
+      {
+        "run_id": "run-d304",
+        "n": 1,
+        "name": "pick",
+        "status": "ok",
+        "at": "now-560s"
+      },
+      {
+        "run_id": "run-d304",
+        "n": 2,
+        "name": "check",
+        "status": "ok",
+        "at": "now-560s"
+      },
+      {
+        "run_id": "run-d304",
+        "n": 3,
+        "name": "pack",
+        "status": "ok",
+        "at": "now-560s"
+      },
+      {
+        "run_id": "run-d304",
+        "n": 4,
+        "name": "label",
+        "status": "ok",
+        "at": "now-560s"
+      },
+      {
+        "run_id": "run-d305",
+        "n": 1,
+        "name": "pick",
+        "status": "ok",
+        "at": "now-330s"
+      },
+      {
+        "run_id": "run-d305",
+        "n": 2,
+        "name": "check",
+        "status": "ok",
+        "at": "now-330s"
+      },
+      {
+        "run_id": "run-d305",
+        "n": 3,
+        "name": "pack",
+        "status": "ok",
+        "at": "now-330s"
+      },
+      {
+        "run_id": "run-d305",
+        "n": 4,
+        "name": "label",
+        "status": "ok",
+        "at": "now-330s"
+      },
+      {
+        "run_id": "run-d3m0",
+        "n": 1,
+        "name": "pick",
+        "status": "ok",
+        "at": "now-680s"
+      },
+      {
+        "run_id": "run-d3m0",
+        "n": 2,
+        "name": "check",
+        "status": "ok",
+        "at": "now-680s"
+      },
+      {
+        "run_id": "run-d3m0",
+        "n": 3,
+        "name": "pack",
+        "status": "ok",
+        "at": "now-680s"
+      },
+      {
+        "run_id": "run-d3m0",
+        "n": 4,
+        "name": "label",
+        "status": "ok",
+        "at": "now-680s"
+      }
+    ],
+    "shipments": [
+      {
+        "id": "shp-d300",
+        "order_id": "ord-d300",
+        "carrier": "courier-north",
+        "sent_at": "now-1470s",
+        "confirmed_at": "now-1440s"
+      },
+      {
+        "id": "shp-d301",
+        "order_id": "ord-d301",
+        "carrier": "courier-north",
+        "sent_at": "now-1240s",
+        "confirmed_at": "now-1210s"
+      },
+      {
+        "id": "shp-d302",
+        "order_id": "ord-d302",
+        "carrier": "courier-north",
+        "sent_at": "now-1010s",
+        "confirmed_at": "now-980s"
+      },
+      {
+        "id": "shp-d303",
+        "order_id": "ord-d303",
+        "carrier": "courier-north",
+        "sent_at": "now-780s",
+        "confirmed_at": "now-750s"
+      },
+      {
+        "id": "shp-d304",
+        "order_id": "ord-d304",
+        "carrier": "courier-north",
+        "sent_at": "now-550s",
+        "confirmed_at": "now-520s"
+      },
+      {
+        "id": "shp-d305",
+        "order_id": "ord-d305",
+        "carrier": "courier-north",
+        "sent_at": "now-320s",
+        "confirmed_at": "now-290s"
+      },
+      {
+        "id": "shp-d3m0",
+        "order_id": "ord-d3m0",
+        "carrier": "courier-north",
+        "sent_at": "now-670s",
+        "confirmed_at": "now-640s"
+      }
+    ]
+  },
+  "logs": [
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1500s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d300\",\"to\":\"received\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1490s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d300\",\"from\":\"received\",\"to\":\"validated\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1480s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d300\",\"from\":\"validated\",\"to\":\"packed\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1480s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"packing run finished\",\"service\":\"pipeline\",\"run_id\":\"run-d300\",\"order_id\":\"ord-d300\",\"steps\":4}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1470s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d300\",\"from\":\"packed\",\"to\":\"shipped\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1440s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d300\",\"from\":\"shipped\",\"to\":\"delivered\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1440s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"shipment confirmed\",\"service\":\"pipeline\",\"shipment_id\":\"shp-d300\",\"order_id\":\"ord-d300\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1270s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d301\",\"to\":\"received\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1260s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d301\",\"from\":\"received\",\"to\":\"validated\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1250s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d301\",\"from\":\"validated\",\"to\":\"packed\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1250s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"packing run finished\",\"service\":\"pipeline\",\"run_id\":\"run-d301\",\"order_id\":\"ord-d301\",\"steps\":4}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1240s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d301\",\"from\":\"packed\",\"to\":\"shipped\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1210s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d301\",\"from\":\"shipped\",\"to\":\"delivered\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1210s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"shipment confirmed\",\"service\":\"pipeline\",\"shipment_id\":\"shp-d301\",\"order_id\":\"ord-d301\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1040s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d302\",\"to\":\"received\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1030s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d302\",\"from\":\"received\",\"to\":\"validated\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1020s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d302\",\"from\":\"validated\",\"to\":\"packed\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1020s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"packing run finished\",\"service\":\"pipeline\",\"run_id\":\"run-d302\",\"order_id\":\"ord-d302\",\"steps\":4}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-1010s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d302\",\"from\":\"packed\",\"to\":\"shipped\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-980s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d302\",\"from\":\"shipped\",\"to\":\"delivered\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-980s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"shipment confirmed\",\"service\":\"pipeline\",\"shipment_id\":\"shp-d302\",\"order_id\":\"ord-d302\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-810s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d303\",\"to\":\"received\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-800s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d303\",\"from\":\"received\",\"to\":\"validated\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-790s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d303\",\"from\":\"validated\",\"to\":\"packed\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-790s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"packing run finished\",\"service\":\"pipeline\",\"run_id\":\"run-d303\",\"order_id\":\"ord-d303\",\"steps\":4}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-780s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d303\",\"from\":\"packed\",\"to\":\"shipped\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-750s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d303\",\"from\":\"shipped\",\"to\":\"delivered\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-750s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"shipment confirmed\",\"service\":\"pipeline\",\"shipment_id\":\"shp-d303\",\"order_id\":\"ord-d303\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-700s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d3m0\",\"to\":\"received\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-690s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d3m0\",\"from\":\"received\",\"to\":\"validated\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-680s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d3m0\",\"from\":\"validated\",\"to\":\"packed\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-680s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"packing run finished\",\"service\":\"pipeline\",\"run_id\":\"run-d3m0\",\"order_id\":\"ord-d3m0\",\"steps\":4}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-670s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d3m0\",\"from\":\"packed\",\"to\":\"shipped\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-640s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d3m0\",\"from\":\"shipped\",\"to\":\"delivered\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-640s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"shipment confirmed\",\"service\":\"pipeline\",\"shipment_id\":\"shp-d3m0\",\"order_id\":\"ord-d3m0\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-580s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d304\",\"to\":\"received\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-570s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d304\",\"from\":\"received\",\"to\":\"validated\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-560s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d304\",\"from\":\"validated\",\"to\":\"packed\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-560s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"packing run finished\",\"service\":\"pipeline\",\"run_id\":\"run-d304\",\"order_id\":\"ord-d304\",\"steps\":4}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-550s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d304\",\"from\":\"packed\",\"to\":\"shipped\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-520s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d304\",\"from\":\"shipped\",\"to\":\"delivered\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-520s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"shipment confirmed\",\"service\":\"pipeline\",\"shipment_id\":\"shp-d304\",\"order_id\":\"ord-d304\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-350s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d305\",\"to\":\"received\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-340s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d305\",\"from\":\"received\",\"to\":\"validated\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-330s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d305\",\"from\":\"validated\",\"to\":\"packed\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-330s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"packing run finished\",\"service\":\"pipeline\",\"run_id\":\"run-d305\",\"order_id\":\"ord-d305\",\"steps\":4}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-320s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d305\",\"from\":\"packed\",\"to\":\"shipped\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-290s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"order moved\",\"service\":\"pipeline\",\"order_id\":\"ord-d305\",\"from\":\"shipped\",\"to\":\"delivered\"}"
+    },
+    {
+      "labels": {
+        "service": "pipeline",
+        "container": "agent-fault-stand-pipeline-1",
+        "stream": "stderr"
+      },
+      "at": "now-290s",
+      "line": "{\"time\":\"${at}\",\"level\":\"INFO\",\"msg\":\"shipment confirmed\",\"service\":\"pipeline\",\"shipment_id\":\"shp-d305\",\"order_id\":\"ord-d305\"}"
+    }
+  ],
+  "expected": {
+    "verdict": "problems",
+    "findings": [
+      {
+        "kind": "journal_mismatch",
+        "also_kinds": [],
+        "order_id": "ord-d3m0",
+        "refs": [
+          "orders/ord-d3m0"
+        ]
+      }
+    ]
+  }
+}

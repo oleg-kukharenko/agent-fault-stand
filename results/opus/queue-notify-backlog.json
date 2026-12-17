@@ -1,0 +1,1 @@
+{"findings":[{"kind":"queue_backlog","order_id":"","refs":["tasks/notify","prometheus-alert:QueueBacklog{instance=\"pipeline:9130\", job=\"pipeline\"}"],"summary":"40 notify tasks are pending, with none open or done; the oldest has waited since 05:34:31. No worker is taking notify tasks, and the QueueBacklog alert is firing with value 40."}],"verdict":"problems"}

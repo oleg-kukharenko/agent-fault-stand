@@ -1,0 +1,1 @@
+{"findings":[{"kind":"queue_backlog","order_id":"","refs":["tasks/invoice","prometheus-alert:QueueBacklog{instance=\"pipeline:9130\", job=\"pipeline\"}"],"summary":"Invoice tasks pile up: 65 pending, 0 open, 0 done, oldest enqueued 05:37:18 (~20 min ago), so nobody consumes invoice tasks; the QueueBacklog alert is firing with value 65."}],"verdict":"problems"}

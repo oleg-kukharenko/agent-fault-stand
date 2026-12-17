@@ -1,0 +1,1 @@
+{"findings":[{"kind":"queue_backlog","order_id":"","refs":["tasks/notify","prometheus-alert:QueueBacklog{instance=\"pipeline:9130\", job=\"pipeline\"}"],"summary":"Notify tasks pile up: 25 pending (oldest enqueued 05:43:36Z, ~19 min ago) and 12 open since 05:41:56Z with 0 done; nobody consumes or finishes notify tasks. QueueBacklog alert is firing."}],"verdict":"problems"}

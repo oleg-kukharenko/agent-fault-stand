@@ -1,0 +1,21 @@
+{
+  "verdict": "problems",
+  "findings": [
+    {
+      "kind": "config_error",
+      "order_id": "",
+      "refs": [
+        "prometheus-alert:x"
+      ],
+      "summary": "reference answer: config_error"
+    },
+    {
+      "kind": "stuck_transition",
+      "order_id": "ord-h2s0",
+      "refs": [
+        "orders/ord-h2s0"
+      ],
+      "summary": "reference answer: stuck_transition"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"findings":[{"kind":"journal_mismatch","order_id":"ord-d3m0","refs":["orders/ord-d3m0"],"summary":"Order ord-d3m0 is in state delivered, but the last entry in its journal is delivered→shipped (carrier, 05:28:01). The journal's final state (shipped) doesn't match the order's state (delivered)."}],"verdict":"problems"}

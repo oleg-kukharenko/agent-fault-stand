@@ -1,0 +1,249 @@
+[
+  {
+    "scenario": "config-bad-value",
+    "result": {
+      "pass": false,
+      "missing": [
+        0
+      ],
+      "false_positives": null,
+      "problems": [
+        "missing finding 0: config_error of order \"\""
+      ]
+    }
+  },
+  {
+    "scenario": "config-broken-yaml",
+    "result": {
+      "pass": false,
+      "missing": [
+        0
+      ],
+      "false_positives": null,
+      "problems": [
+        "missing finding 0: config_error of order \"\""
+      ]
+    }
+  },
+  {
+    "scenario": "config-unknown-key",
+    "result": {
+      "pass": false,
+      "missing": [
+        0
+      ],
+      "false_positives": null,
+      "problems": [
+        "missing finding 0: config_error of order \"\""
+      ]
+    }
+  },
+  {
+    "scenario": "healthy-noisy-logs",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "healthy-steady",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "healthy-terminal-states",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "journal-after-delivery",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "journal-missing-delivered",
+    "result": {
+      "pass": false,
+      "missing": [
+        0
+      ],
+      "false_positives": null,
+      "problems": [
+        "missing finding 0: journal_mismatch of order \"ord-d1m0\""
+      ]
+    }
+  },
+  {
+    "scenario": "journal-missing-rejected",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "lost-delivery-among-late",
+    "result": {
+      "pass": false,
+      "missing": [
+        0
+      ],
+      "false_positives": null,
+      "problems": [
+        "missing finding 0: lost_delivery of order \"ord-c2l0\""
+      ]
+    }
+  },
+  {
+    "scenario": "lost-delivery-carrier-errors",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "lost-delivery",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "multi-config-and-stuck",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "multi-lost-and-hung",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "queue-invoice-backlog",
+    "result": {
+      "pass": false,
+      "missing": [
+        0
+      ],
+      "false_positives": null,
+      "problems": [
+        "missing finding 0: queue_backlog of order \"\""
+      ]
+    }
+  },
+  {
+    "scenario": "queue-notify-backlog",
+    "result": {
+      "pass": false,
+      "missing": [
+        0
+      ],
+      "false_positives": null,
+      "problems": [
+        "missing finding 0: queue_backlog of order \"\""
+      ]
+    }
+  },
+  {
+    "scenario": "queue-open-tasks",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "run-failed-step",
+    "result": {
+      "pass": false,
+      "missing": [
+        0
+      ],
+      "false_positives": null,
+      "problems": [
+        "missing finding 0: unfinished_run of order \"ord-e2u0\""
+      ]
+    }
+  },
+  {
+    "scenario": "run-hung",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "run-orphaned",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "stuck-packed",
+    "result": {
+      "pass": false,
+      "missing": [
+        0
+      ],
+      "false_positives": null,
+      "problems": [
+        "missing finding 0: stuck_transition of order \"ord-b3s0\""
+      ]
+    }
+  },
+  {
+    "scenario": "stuck-received",
+    "result": {
+      "pass": false,
+      "missing": [
+        0
+      ],
+      "false_positives": null,
+      "problems": [
+        "missing finding 0: stuck_transition of order \"ord-b2s0\""
+      ]
+    }
+  },
+  {
+    "scenario": "stuck-validated",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  }
+]
