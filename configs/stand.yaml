@@ -15,3 +15,4 @@ kinds:
   - unfinished_run     # a packing run that never finished
   - queue_backlog      # tasks pile up in the queue, nobody takes them
   - config_error       # the pipeline settings file is invalid
+  - event_unpublished  # a transition that must reach the event bus was not published

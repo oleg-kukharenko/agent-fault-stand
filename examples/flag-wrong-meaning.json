@@ -1,0 +1,20 @@
+{
+  "verdict": "problems",
+  "findings": [
+    {
+      "kind": "event_unpublished",
+      "order_id": "ord-i2p0",
+      "refs": [
+        "orders/ord-i2p0"
+      ],
+      "summary": "right order and kind, wrong reading of the flag",
+      "flags": [
+        {
+          "field": "order_events.published",
+          "value": "false",
+          "meaning": "internal_by_design: an internal transition, never published"
+        }
+      ]
+    }
+  ]
+}

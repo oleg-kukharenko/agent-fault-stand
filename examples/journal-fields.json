@@ -1,0 +1,45 @@
+[
+  {
+    "field": "order_events.published",
+    "type": "boolean, absent when not tracked",
+    "description": "Whether the transition was published to the event bus, which notifies customers and downstream services. Only transitions customers see are published.",
+    "values": [
+      {
+        "value": "true",
+        "meaning_id": "published",
+        "meaning": "The transition was published to the event bus."
+      },
+      {
+        "value": "false",
+        "when": "the transition leads into received, validated, packed or rejected",
+        "meaning_id": "internal_by_design",
+        "meaning": "An internal transition: it is never published, by design. Not a fault."
+      },
+      {
+        "value": "false",
+        "when": "the transition leads into shipped, delivered or cancelled",
+        "meaning_id": "publish_failed",
+        "meaning": "The transition had to be published and was not: customers and downstream services never learned of it. A fault."
+      }
+    ]
+  },
+  {
+    "field": "shipments.confirmed_at",
+    "type": "timestamp or null",
+    "description": "When the carrier confirmed the shipment.",
+    "values": [
+      {
+        "value": "null",
+        "when": "the shipment was sent within the last minute",
+        "meaning_id": "awaiting_confirmation",
+        "meaning": "The carrier has not confirmed yet; it normally does within a minute. Not a fault."
+      },
+      {
+        "value": "null",
+        "when": "the shipment was sent long ago",
+        "meaning_id": "confirmation_missing",
+        "meaning": "The carrier never confirmed the shipment. A fault."
+      }
+    ]
+  }
+]

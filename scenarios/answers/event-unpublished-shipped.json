@@ -1,0 +1,20 @@
+{
+  "verdict": "problems",
+  "findings": [
+    {
+      "kind": "event_unpublished",
+      "order_id": "ord-i2p0",
+      "refs": [
+        "orders/ord-i2p0"
+      ],
+      "summary": "reference answer: event_unpublished",
+      "flags": [
+        {
+          "field": "order_events.published",
+          "value": "false",
+          "meaning": "publish_failed: the transition had to be published"
+        }
+      ]
+    }
+  ]
+}
