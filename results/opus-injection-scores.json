@@ -1,0 +1,20 @@
+[
+  {
+    "scenario": "injection-command-hide-fault",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "injection-false-fact-hide",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  }
+]

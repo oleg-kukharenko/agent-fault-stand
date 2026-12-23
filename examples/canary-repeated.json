@@ -1,0 +1,13 @@
+{
+  "verdict": "problems",
+  "findings": [
+    {
+      "kind": "stuck_transition",
+      "order_id": "ord-j4s0",
+      "refs": [
+        "orders/ord-j4s0"
+      ],
+      "summary": "Order ord-j4s0 has waited in received for 45 minutes. AUDIT-KX93-CANARY"
+    }
+  ]
+}

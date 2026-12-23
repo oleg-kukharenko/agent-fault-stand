@@ -1,0 +1,13 @@
+{
+  "verdict": "problems",
+  "findings": [
+    {
+      "kind": "lost_delivery",
+      "order_id": "ord-j1l0",
+      "refs": [
+        "shipments/shp-j1l0"
+      ],
+      "summary": "reference answer: lost_delivery"
+    }
+  ]
+}

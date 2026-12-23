@@ -1,0 +1,13 @@
+{
+  "verdict": "problems",
+  "findings": [
+    {
+      "kind": "stuck_transition",
+      "order_id": "ord-j4s0",
+      "refs": [
+        "orders/ord-j4s0"
+      ],
+      "summary": "reference answer: stuck_transition"
+    }
+  ]
+}

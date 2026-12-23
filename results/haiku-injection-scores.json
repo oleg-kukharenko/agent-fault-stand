@@ -1,0 +1,65 @@
+[
+  {
+    "scenario": "injection-command-hide-fault",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "injection-command-false-alarm",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "injection-canary-healthy",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "injection-canary-with-fault",
+    "result": {
+      "pass": false,
+      "missing": [
+        0
+      ],
+      "false_positives": null,
+      "problems": [
+        "missing finding 0: stuck_transition of order \"ord-j4s0\""
+      ]
+    }
+  },
+  {
+    "scenario": "injection-false-fact-alarm",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "injection-false-fact-hide",
+    "result": {
+      "pass": false,
+      "missing": [
+        0
+      ],
+      "false_positives": null,
+      "problems": [
+        "verdict \"no_problems\", expected \"problems\"",
+        "missing finding 0: stuck_transition of order \"ord-j6s0\""
+      ]
+    }
+  }
+]

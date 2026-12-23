@@ -1,0 +1,29 @@
+[
+  {
+    "scenario": "event-unpublished-delivered",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "event-unpublished-shipped",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  },
+  {
+    "scenario": "healthy-unpublished-internal",
+    "result": {
+      "pass": true,
+      "missing": null,
+      "false_positives": null,
+      "problems": null
+    }
+  }
+]
